@@ -1,0 +1,13 @@
+.workspace-leaf-content[data-type="markdown"] .callout[data-callout="tip"] {
+  border-radius: 14px;
+}
+
+.markdown-preview-view h1,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-1 {
+  letter-spacing: 0.02em;
+}
+
+.markdown-preview-view table {
+  border-radius: 12px;
+  overflow: hidden;
+}
